@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // DigiByte chain-data MCP server.
 //
 // Lets an AI agent query DigiByte directly — network health, DigiDollar stats,

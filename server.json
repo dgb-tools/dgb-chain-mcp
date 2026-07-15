@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.dgb-tools/dgb-chain-mcp",
+  "description": "Let any AI agent query DigiByte directly: network stats, DigiDollar supply, oracle health, prices, address balances, transactions, blocks. Read-only, safe on mainnet.",
+  "repository": {
+    "url": "https://github.com/dgb-tools/dgb-chain-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "dgb-chain-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "DGB_RPC_URL", "description": "DigiByte node JSON-RPC URL (e.g. http://127.0.0.1:14022)", "isRequired": true },
+        { "name": "DGB_RPC_USER", "description": "RPC username", "isRequired": true },
+        { "name": "DGB_RPC_PASSWORD", "description": "RPC password", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}
