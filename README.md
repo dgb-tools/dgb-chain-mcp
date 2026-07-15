@@ -67,6 +67,9 @@ Then add it to your MCP client (Claude Desktop / Claude Code):
 
 - [dgb-digidollar-mcp](https://github.com/dgb-tools/dgb-digidollar-mcp) — the payment side: an agent *pays* in DigiDollar.
 - [dgb-x402](https://github.com/dgb-tools/dgb-x402) — accept DigiDollar payments from agents.
+- **Background:** [the write-up](https://medium.com/@sapidseoblog/i-asked-claude-about-digibytes-digidollar-supply-ed064140a29f) · [DigiByte-Core discussion](https://github.com/orgs/DigiByte-Core/discussions/426)
+
+Install: `npm i -g dgb-chain-mcp` (or run via `npx dgb-chain-mcp`).
 
 Independent community project. Not affiliated with the DigiByte Foundation.
 MIT licensed.
