@@ -1,0 +1,25 @@
+{
+  "name": "dgb-chain-mcp",
+  "version": "0.1.0",
+  "description": "Let any AI agent query DigiByte directly: network stats, DigiDollar supply, oracle health, prices, addresses, transactions. Read-only, works on mainnet.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env src/server.js"
+  },
+  "keywords": [
+    "digibyte",
+    "digidollar",
+    "mcp",
+    "ai-agents",
+    "blockchain-data",
+    "oracle"
+  ],
+  "author": "Michael Emery",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}
